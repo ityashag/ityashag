@@ -2,15 +2,15 @@
 
 Working professional, contributing to open source.
 
-`C++` `JavaScript` `Python` &nbsp;·&nbsp; 31 public repos &nbsp;·&nbsp; on GitHub since Jan 2022
+`C++` `JavaScript` `Python` &nbsp;·&nbsp; 32 public repos &nbsp;·&nbsp; on GitHub since Jan 2022
 
 ## Receipts
 
-<img src="assets/receipt.svg" alt="Paper receipt floating in space: 40 pull requests, 27 merged, 11 open, plus 7002 and minus 811 lines." width="100%">
+<img src="assets/receipt.svg" alt="Paper receipt floating in space: 41 pull requests, 27 merged, 12 open, plus 7108 and minus 857 lines." width="100%">
 
 <sub>This page rebuilds itself from the GitHub API every day. [Make your own with orbit-profile](https://github.com/ityashag/orbit-profile).</sub>
 
-40 pull requests to 7 projects (Bug fixes 28 · Other 5 · Docs 3 · Security fixes 1 · Tests 1 · Cleanup 1 · Features 1). 27 of 27 code fixes shipped with tests.
+41 pull requests to 8 projects (Bug fixes 28 · Other 5 · Docs 3 · Features 2 · Security fixes 1 · Tests 1 · Cleanup 1). 27 of 27 code fixes shipped with tests.
 
 ### Where the work went
 
@@ -21,6 +21,7 @@ Working professional, contributing to open source.
 | [gosnmp](https://github.com/gosnmp/gosnmp) | 0 | 4 | SNMPv3 4 |
 | [KanaDojo](https://github.com/lingdojo/kana-dojo) | 1 | 0 | Community themes 3 |
 | [Jenkins](https://github.com/jenkinsci/jenkins) | 1 | 1 | Plugin manager 1 · Translations 1 |
+| [shuaibiyy/awesome-tf](https://github.com/shuaibiyy/awesome-tf) | 0 | 1 | shuaibiyy/awesome-tf 1 |
 | [Apache Airflow](https://github.com/apache/airflow) | 0 | 1 | Configuration 1 |
 | [MinIO JS](https://github.com/minio/minio-js) | 0 | 1 | AWS credentials 1 |
 
@@ -37,7 +38,7 @@ Working professional, contributing to open source.
   When Launchpad&#x27;s API stops answering, the Linux CLI check now says so.
 
 <details>
-<summary>All 40 pull requests, each with what it does</summary>
+<summary>All 41 pull requests, each with what it does</summary>
 <br>
 
 **AMD Gaia** · 25
@@ -128,6 +129,11 @@ Working professional, contributing to open source.
 - [Show values and apostrophes in translated messages](https://github.com/jenkinsci/jenkins/pull/27735) · <sub>merged</sub><br>
   In 55 translation files across 21 languages, a message shows `{0}` instead of its value, loses its apostrophe, or reads an argument the code never passes.
 
+**shuaibiyy/awesome-tf** · 1
+
+- [Add Infraglass to Tools](https://github.com/shuaibiyy/awesome-tf/pull/483) · <sub>open</sub><br>
+  Adds Infraglass to Tools.
+
 **Apache Airflow** · 1
 
 - [Hide team scoped per-key secrets backend kwargs in config output](https://github.com/apache/airflow/pull/77011) · <sub>open</sub><br>
@@ -180,8 +186,9 @@ It merged, then a later merge from another PR accidentally removed it along with
 - [x] First merge at [AMD Gaia](https://github.com/amd/gaia) · 25 merged so far
 - [ ] First merge at [prometheus/prometheus](https://github.com/prometheus/prometheus) · 4 PRs in review
 - [ ] First merge at [gosnmp](https://github.com/gosnmp/gosnmp) · 4 PRs in review
+- [ ] First merge at [shuaibiyy/awesome-tf](https://github.com/shuaibiyy/awesome-tf) · [#483](https://github.com/shuaibiyy/awesome-tf/pull/483) in review
 - [ ] First merge at [Apache Airflow](https://github.com/apache/airflow) · [#77011](https://github.com/apache/airflow/pull/77011) in review
 - [ ] First merge at [MinIO JS](https://github.com/minio/minio-js) · [#1516](https://github.com/minio/minio-js/pull/1516) in review
 - [ ] 50 merged pull requests · 27 so far
 
-<sub>Numbers from the GitHub API, last updated 4 Dec 2026.</sub>
+<sub>Numbers from the GitHub API, last updated 5 Dec 2026.</sub>
