@@ -6,7 +6,7 @@ Working professional, contributing to open source.
 
 ## Receipts
 
-<img src="assets/receipt.svg" alt="Paper receipt floating in space: 41 pull requests, 27 merged, 12 open, plus 7108 and minus 857 lines." width="100%">
+<img src="assets/receipt.svg" alt="Paper receipt floating in space: 41 pull requests, 28 merged, 11 open, plus 7107 and minus 857 lines." width="100%">
 
 <sub>This page rebuilds itself from the GitHub API every day. [Make your own with orbit-profile](https://github.com/ityashag/orbit-profile).</sub>
 
@@ -21,12 +21,14 @@ Working professional, contributing to open source.
 | [gosnmp](https://github.com/gosnmp/gosnmp) | 0 | 4 | SNMPv3 4 |
 | [KanaDojo](https://github.com/lingdojo/kana-dojo) | 1 | 0 | Community themes 3 |
 | [Jenkins](https://github.com/jenkinsci/jenkins) | 1 | 1 | Plugin manager 1 · Translations 1 |
-| [shuaibiyy/awesome-tf](https://github.com/shuaibiyy/awesome-tf) | 0 | 1 | shuaibiyy/awesome-tf 1 |
+| [shuaibiyy/awesome-tf](https://github.com/shuaibiyy/awesome-tf) | 1 | 0 | shuaibiyy/awesome-tf 1 |
 | [Apache Airflow](https://github.com/apache/airflow) | 0 | 1 | Configuration 1 |
 | [MinIO JS](https://github.com/minio/minio-js) | 0 | 1 | AWS credentials 1 |
 
 ### Recently merged
 
+- **shuaibiyy/awesome-tf** · [Add Infraglass to Tools](https://github.com/shuaibiyy/awesome-tf/pull/483) · <sub>merged</sub><br>
+  Adds Infraglass to Tools.
 - **AMD Gaia** · [record a failing recurring schedule on the schedule itself](https://github.com/amd/gaia/pull/8320) · <sub>merged</sub><br>
   A recurring schedule whose runs fail now says so: `gaia schedule list` adds `failing=N`, and `gaia schedule show` prints how many runs in a row failed, when the latest did, its error, and the last run that succeeded.
 - **AMD Gaia** · [name GAIA&#x27;s chat model in the status line on a shared Lemonade](https://github.com/amd/gaia/pull/8224) · <sub>merged</sub><br>
@@ -34,8 +36,6 @@ Working professional, contributing to open source.
 - **AMD Gaia** · [mark a goal stalled after 10 check-backs in a row](https://github.com/amd/gaia/pull/8223) · <sub>merged</sub><br>
   A background goal that only ever asks to check back later is now marked stalled after 10 check-backs in a row, with the agent&#x27;s last reason, instead of running until the hourly cap.
 - **AMD Gaia** · [map Unicode look-alikes when neutralizing fence-marker names](https://github.com/amd/gaia/pull/8215) · <sub>merged</sub>
-- **AMD Gaia** · [name a Launchpad API timeout as an outage](https://github.com/amd/gaia/pull/7163) · <sub>merged</sub><br>
-  When Launchpad&#x27;s API stops answering, the Linux CLI check now says so.
 
 <details>
 <summary>All 41 pull requests, each with what it does</summary>
@@ -131,7 +131,7 @@ Working professional, contributing to open source.
 
 **shuaibiyy/awesome-tf** · 1
 
-- [Add Infraglass to Tools](https://github.com/shuaibiyy/awesome-tf/pull/483) · <sub>open</sub><br>
+- [Add Infraglass to Tools](https://github.com/shuaibiyy/awesome-tf/pull/483) · <sub>merged</sub><br>
   Adds Infraglass to Tools.
 
 **Apache Airflow** · 1
@@ -184,11 +184,11 @@ It merged, then a later merge from another PR accidentally removed it along with
 - [x] First merged PR in a project with 10k+ stars · [Jenkins #27735](https://github.com/jenkinsci/jenkins/pull/27735)
 - [x] Caught a merge that wiped 5 KanaDojo themes and [opened the fix](https://github.com/lingdojo/kana-dojo/pull/33693)
 - [x] First merge at [AMD Gaia](https://github.com/amd/gaia) · 25 merged so far
+- [x] First merge at [shuaibiyy/awesome-tf](https://github.com/shuaibiyy/awesome-tf) · 1 merged so far
 - [ ] First merge at [prometheus/prometheus](https://github.com/prometheus/prometheus) · 4 PRs in review
 - [ ] First merge at [gosnmp](https://github.com/gosnmp/gosnmp) · 4 PRs in review
-- [ ] First merge at [shuaibiyy/awesome-tf](https://github.com/shuaibiyy/awesome-tf) · [#483](https://github.com/shuaibiyy/awesome-tf/pull/483) in review
 - [ ] First merge at [Apache Airflow](https://github.com/apache/airflow) · [#77011](https://github.com/apache/airflow/pull/77011) in review
 - [ ] First merge at [MinIO JS](https://github.com/minio/minio-js) · [#1516](https://github.com/minio/minio-js/pull/1516) in review
-- [ ] 50 merged pull requests · 27 so far
+- [ ] 50 merged pull requests · 28 so far
 
-<sub>Numbers from the GitHub API, last updated 24 Dec 2026.</sub>
+<sub>Numbers from the GitHub API, last updated 25 Dec 2026.</sub>
